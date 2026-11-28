@@ -68,37 +68,37 @@
     "points": 238
   },
   "q-playstation-5": {
-    "checked": "2026-11-27T22:20:56+00:00",
-    "price": 399.99,
+    "checked": "2026-11-28T21:23:32+00:00",
+    "price": 382.72,
     "currency": "USD",
-    "previous": 449.99,
-    "count": 25,
-    "stores": 15,
+    "previous": 399.99,
+    "count": 30,
+    "stores": 18,
     "cheapest": {
-      "title": "Sony PlayStation 5 Digital Edition 825GB",
-      "store": "GameStop",
-      "price": 399.99,
-      "link": "https://www.google.com/search?ibp=oshop&q=Playstation+5&prds=localAnnotatedOfferId:1,catalogid:15349206165919107763,gpcid:982231405443478284,pvo:2,pvt:hg&gl=us&udm=28&pvorigin=2",
-      "image": "https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcQWxds8pDx1GuYaS-Q_cMfONyr76TrUKPhtHcxYk36W1uZn0AErh69pJ3kXLa3JvHnmMipCQtpuiksb68504x92O8UZicDptAm_toikhIdFUZEVEaFzhu2Q",
+      "title": "Sony PS5 PlayStation 5 Console Disc Edition",
+      "store": "eBay",
+      "price": 382.72,
+      "link": "https://www.google.com/search?ibp=oshop&q=Playstation+5&prds=localAnnotatedOfferId:1,catalogid:14466440236646965188,gpcid:13810799990930572473,pvo:2,pvt:hg&gl=us&udm=28&pvorigin=2",
+      "image": "https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcTpNhcix9tZpfp0kAYchCkq_lLKVYIchqNsSAT_EBHOfYeIMisK4FkWEQaOifuqWoRpi8M8JzcQdg1HBRdt37m5GGQU2tnMRQ",
       "rating": 4.5,
       "reviews": 41000
     },
     "best_value": {
-      "title": "Sony PlayStation 5 Digital Edition 825GB",
-      "store": "GameStop",
-      "price": 399.99,
-      "link": "https://www.google.com/search?ibp=oshop&q=Playstation+5&prds=localAnnotatedOfferId:1,catalogid:15349206165919107763,gpcid:982231405443478284,pvo:2,pvt:hg&gl=us&udm=28&pvorigin=2",
-      "image": "https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcQWxds8pDx1GuYaS-Q_cMfONyr76TrUKPhtHcxYk36W1uZn0AErh69pJ3kXLa3JvHnmMipCQtpuiksb68504x92O8UZicDptAm_toikhIdFUZEVEaFzhu2Q",
-      "rating": 4.5,
-      "reviews": 41000,
-      "score": 84
+      "title": "Sony PlayStation 5 Console Slim Digital Version 825GB",
+      "store": "mayarochat.com",
+      "price": 488.0,
+      "link": "https://www.google.com/search?ibp=oshop&q=Playstation+5&prds=localAnnotatedOfferId:1,catalogid:3576465185937533849,gpcid:390479713998266085,pvo:2,pvt:hg&gl=us&udm=28&pvorigin=2",
+      "image": "https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcQ8vEEKIg6kGMN4j0mYby4_0M3MXutVQ4GLiqnp1mua894hv7WDkBqiURaXSAJmgjZEFWzqLG2f5DlNk_IPkNMpOuAOqQfKPydRRuRYLkMY4dnxTj76D74XYg",
+      "rating": 4.9,
+      "reviews": 1200,
+      "score": 92
     },
-    "image": "https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcQWxds8pDx1GuYaS-Q_cMfONyr76TrUKPhtHcxYk36W1uZn0AErh69pJ3kXLa3JvHnmMipCQtpuiksb68504x92O8UZicDptAm_toikhIdFUZEVEaFzhu2Q",
+    "image": "https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcTpNhcix9tZpfp0kAYchCkq_lLKVYIchqNsSAT_EBHOfYeIMisK4FkWEQaOifuqWoRpi8M8JzcQdg1HBRdt37m5GGQU2tnMRQ",
     "min": 269.55,
     "min_date": "2026-11-21",
     "max": 589.99,
     "max_date": "2026-11-25",
-    "avg": 438.61,
-    "points": 11
+    "avg": 433.95,
+    "points": 12
   }
 }
