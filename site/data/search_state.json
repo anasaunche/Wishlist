@@ -68,37 +68,37 @@
     "points": 238
   },
   "q-playstation-5": {
-    "checked": "2026-11-28T21:23:32+00:00",
-    "price": 382.72,
+    "checked": "2026-11-29T21:28:55+00:00",
+    "price": 250.0,
     "currency": "USD",
-    "previous": 399.99,
-    "count": 30,
-    "stores": 18,
+    "previous": 382.72,
+    "count": 28,
+    "stores": 16,
     "cheapest": {
-      "title": "Sony PS5 PlayStation 5 Console Disc Edition",
-      "store": "eBay",
-      "price": 382.72,
-      "link": "https://www.google.com/search?ibp=oshop&q=Playstation+5&prds=localAnnotatedOfferId:1,catalogid:14466440236646965188,gpcid:13810799990930572473,pvo:2,pvt:hg&gl=us&udm=28&pvorigin=2",
-      "image": "https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcTpNhcix9tZpfp0kAYchCkq_lLKVYIchqNsSAT_EBHOfYeIMisK4FkWEQaOifuqWoRpi8M8JzcQdg1HBRdt37m5GGQU2tnMRQ",
-      "rating": 4.5,
-      "reviews": 41000
+      "title": "Ps5",
+      "store": "enaireopeninnovation.com",
+      "price": 250.0,
+      "link": "https://www.google.com/search?ibp=oshop&q=Playstation+5&prds=localAnnotatedOfferId:1,catalogid:11062660598296942559,pvo:2,pvt:hg&gl=us&udm=28&pvorigin=2",
+      "image": "https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcSIxluS5WZqIKUsv46JL8WkHXVdG4InJJyFfEWp5RfwtSLMP6rG-Pq-S8wM4_HltGOgpjDtEgp8-q_dgcccJnefR-D4j03mPQ",
+      "rating": null,
+      "reviews": 0
     },
     "best_value": {
-      "title": "Sony PlayStation 5 Console Slim Digital Version 825GB",
-      "store": "mayarochat.com",
-      "price": 488.0,
-      "link": "https://www.google.com/search?ibp=oshop&q=Playstation+5&prds=localAnnotatedOfferId:1,catalogid:3576465185937533849,gpcid:390479713998266085,pvo:2,pvt:hg&gl=us&udm=28&pvorigin=2",
-      "image": "https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcQ8vEEKIg6kGMN4j0mYby4_0M3MXutVQ4GLiqnp1mua894hv7WDkBqiURaXSAJmgjZEFWzqLG2f5DlNk_IPkNMpOuAOqQfKPydRRuRYLkMY4dnxTj76D74XYg",
-      "rating": 4.9,
-      "reviews": 1200,
-      "score": 92
+      "title": "Sony PlayStation 5 Console – Call of Duty Modern Warfare III Bundle Slim",
+      "store": "Phatisfay",
+      "price": 480.0,
+      "link": "https://www.google.com/search?ibp=oshop&q=Playstation+5&prds=localAnnotatedOfferId:1,catalogid:14266876883568251923,gpcid:10761746540315789131,pvo:2,pvt:hg&gl=us&udm=28&pvorigin=2",
+      "image": "https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcROLXwV5MjdTZzTmf9KTIffZJsaup8taonqa_RmOh4Fh1hILKEXhmpxKpwl5nGb6DxxoOqM2rP1Nu1Zj8aJvSLtMT5KYZ_qScQlv1F4HS59AR8uo6kKwsoR",
+      "rating": 4.5,
+      "reviews": 41000,
+      "score": 75
     },
-    "image": "https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcTpNhcix9tZpfp0kAYchCkq_lLKVYIchqNsSAT_EBHOfYeIMisK4FkWEQaOifuqWoRpi8M8JzcQdg1HBRdt37m5GGQU2tnMRQ",
-    "min": 269.55,
-    "min_date": "2026-11-21",
+    "image": "https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcSIxluS5WZqIKUsv46JL8WkHXVdG4InJJyFfEWp5RfwtSLMP6rG-Pq-S8wM4_HltGOgpjDtEgp8-q_dgcccJnefR-D4j03mPQ",
+    "min": 250.0,
+    "min_date": "2026-11-29",
     "max": 589.99,
     "max_date": "2026-11-25",
-    "avg": 433.95,
-    "points": 12
+    "avg": 419.8,
+    "points": 13
   }
 }
