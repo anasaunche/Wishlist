@@ -68,37 +68,37 @@
     "points": 238
   },
   "q-playstation-5": {
-    "checked": "2026-12-01T04:15:31+00:00",
-    "price": 375.0,
+    "checked": "2026-12-02T11:59:35+00:00",
+    "price": 471.05,
     "currency": "USD",
-    "previous": 250.0,
+    "previous": 375.0,
     "count": 27,
-    "stores": 16,
+    "stores": 19,
     "cheapest": {
-      "title": "PlayStation 5 Bundle",
-      "store": "enaireopeninnovation.com",
-      "price": 375.0,
-      "link": "https://www.google.com/search?ibp=oshop&q=Playstation+5&prds=localAnnotatedOfferId:1,catalogid:10614723039341852056,gpcid:14926496650960207670,pvo:2,pvt:hg&gl=us&udm=28&pvorigin=2",
-      "image": "https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcTFS5e58ucgevHQxo5BNyUxnRjj0-wv-CJ1_lVDNEwV_lPybtwMcxrTM1JF-SQnqRR6pa371SzOSGos_LoQpJ4jsnvsapcG3Q",
-      "rating": 4.0,
-      "reviews": 210
+      "title": "Playstation Ps5 Digital Edtion 825gb",
+      "store": "AliExpress",
+      "price": 471.05,
+      "link": "https://www.google.com/search?ibp=oshop&q=Playstation+5&prds=localAnnotatedOfferId:1,catalogid:13855017263942249601,gpcid:11661091830578386140,pvo:2,pvt:hg&gl=us&udm=28&pvorigin=2",
+      "image": "https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcS2kUCHAKmqQZwE84e4lftYDPM6Kljh1_2c9FTAlJrCSL85eohwya8f7DSwHhuVOf1g9Iwm7kAx6_yp-EmkLtZjR0Sf3GLDQHhWfft-ILMtGmFryg9XhR90",
+      "rating": 4.9,
+      "reviews": 13
     },
     "best_value": {
-      "title": "Playstation 5 Gaming Console Disc Edition With Accessories",
-      "store": "enaireopeninnovation.com",
-      "price": 438.0,
-      "link": "https://www.google.com/search?ibp=oshop&q=Playstation+5&prds=localAnnotatedOfferId:1,catalogid:8856111974252145517,gpcid:2002358414063763788,pvo:2,pvt:hg&gl=us&udm=28&pvorigin=2",
-      "image": "https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcQ4TIn41ExrAYJvfQrvgtPxYlW9eaEg1i-i3Z4r7S7eTeL4_dia4JCI3Sat8V3olNj7WiOd7qtTBg-38HWUXAC-7q3g0evlEQ",
+      "title": "Sony DualSense Wireless Controller PlayStation",
+      "store": "mercari.com",
+      "price": 525.0,
+      "link": "https://www.google.com/search?ibp=oshop&q=Playstation+5&prds=localAnnotatedOfferId:1,catalogid:8839729411153425188,gpcid:6215260271795925720,pvo:2,pvt:hg&gl=us&udm=28&pvorigin=2",
+      "image": "https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcQrB8kwL-G6eUboQjuvj_J8n1KRWzvOyxpljlfDsuN-4VeeF2J_LpMK8umc5BANAvtPI7PUblagQlEODgmqNH1zzuZMY9r6",
       "rating": 4.5,
-      "reviews": 41000,
+      "reviews": 36000,
       "score": 81
     },
-    "image": "https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcTFS5e58ucgevHQxo5BNyUxnRjj0-wv-CJ1_lVDNEwV_lPybtwMcxrTM1JF-SQnqRR6pa371SzOSGos_LoQpJ4jsnvsapcG3Q",
+    "image": "https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcS2kUCHAKmqQZwE84e4lftYDPM6Kljh1_2c9FTAlJrCSL85eohwya8f7DSwHhuVOf1g9Iwm7kAx6_yp-EmkLtZjR0Sf3GLDQHhWfft-ILMtGmFryg9XhR90",
     "min": 250.0,
     "min_date": "2026-11-29",
     "max": 589.99,
     "max_date": "2026-11-25",
-    "avg": 416.6,
-    "points": 14
+    "avg": 420.23,
+    "points": 15
   }
 }
