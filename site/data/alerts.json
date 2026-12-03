@@ -1,5 +1,20 @@
 [
   {
+    "id": "q-playstation-5-1796313947",
+    "item_id": "q-playstation-5",
+    "name": "Playstation 5",
+    "date": "2026-12-03T16:05:47+00:00",
+    "old": 471.05,
+    "new": 336.0,
+    "pct": 28.7,
+    "currency": "USD",
+    "reasons": [
+      "📉 Bajó 29% desde el último precio",
+      "🏪 En Ripple Projects"
+    ],
+    "url": "https://www.google.com/search?ibp=oshop&q=Playstation+5&prds=localAnnotatedOfferId:1,catalogid:8856111974252145517,gpcid:2002358414063763788,pvo:2,pvt:hg&gl=us&udm=28&pvorigin=2"
+  },
+  {
     "id": "q-playstation-5-1795987737",
     "item_id": "q-playstation-5",
     "name": "Playstation 5",

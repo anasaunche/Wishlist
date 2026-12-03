@@ -68,37 +68,37 @@
     "points": 238
   },
   "q-playstation-5": {
-    "checked": "2026-12-02T11:59:35+00:00",
-    "price": 471.05,
+    "checked": "2026-12-03T16:05:46+00:00",
+    "price": 336.0,
     "currency": "USD",
-    "previous": 375.0,
-    "count": 27,
-    "stores": 19,
+    "previous": 471.05,
+    "count": 30,
+    "stores": 14,
     "cheapest": {
-      "title": "Playstation Ps5 Digital Edtion 825gb",
-      "store": "AliExpress",
-      "price": 471.05,
-      "link": "https://www.google.com/search?ibp=oshop&q=Playstation+5&prds=localAnnotatedOfferId:1,catalogid:13855017263942249601,gpcid:11661091830578386140,pvo:2,pvt:hg&gl=us&udm=28&pvorigin=2",
-      "image": "https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcS2kUCHAKmqQZwE84e4lftYDPM6Kljh1_2c9FTAlJrCSL85eohwya8f7DSwHhuVOf1g9Iwm7kAx6_yp-EmkLtZjR0Sf3GLDQHhWfft-ILMtGmFryg9XhR90",
-      "rating": 4.9,
-      "reviews": 13
+      "title": "Playstation 5 Gaming Console Disc Edition With Accessories",
+      "store": "Ripple Projects",
+      "price": 336.0,
+      "link": "https://www.google.com/search?ibp=oshop&q=Playstation+5&prds=localAnnotatedOfferId:1,catalogid:8856111974252145517,gpcid:2002358414063763788,pvo:2,pvt:hg&gl=us&udm=28&pvorigin=2",
+      "image": "https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcTQWH5uNIO8WF1PNJvvbPB5pKDnGNPPCLri6zoHv30xLk8-pVJepUWwJ9NZVBicUZbheKyqlWIdbxsP4wlw1OJ5Iy9nKlRvZVzOeZxFAGVmS_jj1LyWBE3Rmg",
+      "rating": 1.0,
+      "reviews": 2
     },
     "best_value": {
-      "title": "Sony DualSense Wireless Controller PlayStation",
-      "store": "mercari.com",
-      "price": 525.0,
-      "link": "https://www.google.com/search?ibp=oshop&q=Playstation+5&prds=localAnnotatedOfferId:1,catalogid:8839729411153425188,gpcid:6215260271795925720,pvo:2,pvt:hg&gl=us&udm=28&pvorigin=2",
-      "image": "https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcQrB8kwL-G6eUboQjuvj_J8n1KRWzvOyxpljlfDsuN-4VeeF2J_LpMK8umc5BANAvtPI7PUblagQlEODgmqNH1zzuZMY9r6",
-      "rating": 4.5,
-      "reviews": 36000,
-      "score": 81
+      "title": "Sony PlayStation 5 Digital Edition 825GB Marvel Wolverine Battle Yellow Bundle",
+      "store": "GameStop",
+      "price": 649.99,
+      "link": "https://www.google.com/search?ibp=oshop&q=Playstation+5&prds=localAnnotatedOfferId:1,catalogid:9908583768713725158,gpcid:1217782193710298178,pvo:2,pvt:hg&gl=us&udm=28&pvorigin=2",
+      "image": "https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcRCbSwQQ9aRwlZm03vt3iqZ3XL7pgbtE6WCKamxmLwg33DVn9aBAHqOrAPMHVNR7RJFmI5jqr93TDjbHcVrGNU0PBR8TKJNWiPv9FJkKPg2t-nZVHqmfSU_CA",
+      "rating": 4.6,
+      "reviews": 85,
+      "score": 69
     },
-    "image": "https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcS2kUCHAKmqQZwE84e4lftYDPM6Kljh1_2c9FTAlJrCSL85eohwya8f7DSwHhuVOf1g9Iwm7kAx6_yp-EmkLtZjR0Sf3GLDQHhWfft-ILMtGmFryg9XhR90",
+    "image": "https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcTQWH5uNIO8WF1PNJvvbPB5pKDnGNPPCLri6zoHv30xLk8-pVJepUWwJ9NZVBicUZbheKyqlWIdbxsP4wlw1OJ5Iy9nKlRvZVzOeZxFAGVmS_jj1LyWBE3Rmg",
     "min": 250.0,
     "min_date": "2026-11-29",
     "max": 589.99,
     "max_date": "2026-11-25",
-    "avg": 420.23,
-    "points": 15
+    "avg": 414.97,
+    "points": 16
   }
 }
