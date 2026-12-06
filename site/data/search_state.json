@@ -68,37 +68,37 @@
     "points": 238
   },
   "q-playstation-5": {
-    "checked": "2026-12-05T21:32:10+00:00",
-    "price": 483.92,
+    "checked": "2026-12-06T21:30:30+00:00",
+    "price": 275.0,
     "currency": "USD",
-    "previous": 336.0,
-    "count": 29,
-    "stores": 18,
+    "previous": 483.92,
+    "count": 25,
+    "stores": 11,
     "cheapest": {
-      "title": "Sony Midnight Black Midnight Black",
-      "store": "Japan Figure",
-      "price": 483.92,
-      "link": "https://www.google.com/search?ibp=oshop&q=Playstation+5&prds=localAnnotatedOfferId:1,catalogid:12272411688198273297,gpcid:17836405993481188923,pvo:2,pvt:hg&gl=us&udm=28&pvorigin=2",
-      "image": "https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcQopp_LX42SK_mGpVdyAREy50ARmvYnzDqsbp_KSYQ0fnC300chAhB_qhiP7OrvinSarxmu9yy8AogjTw0PnKXU4V4KlZY09OsQ-RCQn4E",
-      "rating": 1.0,
-      "reviews": 1
+      "title": "Sony PlayStation 5 (model group - slim)",
+      "store": "enaireopeninnovation.com",
+      "price": 275.0,
+      "link": "https://www.google.com/search?ibp=oshop&q=Playstation+5&prds=localAnnotatedOfferId:1,catalogid:9834713240742412227,gpcid:6851405989809388226,pvo:2,pvt:hg&gl=us&udm=28&pvorigin=2",
+      "image": "https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcRInyr8FPicAY8L3Yai_JHPcB3LBZXgn_4SnTwa8CpwSBZRfWyeVsR0f3cf8QtNJ8hyynN9uR9oDQjLKD3Lm5MHwg9-CGTycdVS8ccQxNvI",
+      "rating": 5.0,
+      "reviews": 4
     },
     "best_value": {
       "title": "PlayStation 5 Console",
-      "store": "mercari.com",
-      "price": 640.0,
+      "store": "enaireopeninnovation.com",
+      "price": 320.0,
       "link": "https://www.google.com/search?ibp=oshop&q=Playstation+5&prds=localAnnotatedOfferId:1,catalogid:14466440236646965188,gpcid:7658542079447268172,pvo:2,pvt:hg&gl=us&udm=28&pvorigin=2",
-      "image": "https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcTLP0a9sEbl9Eqn-UZHubVSLqsrd2NQF6dATbVIOWs8VLUV3yHdlo2Y1sKSoHmhchc94p4NSoN2Gmasvre8evnZG5rBX_IN1g",
+      "image": "https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcTYtSp5y1XjeG70E4ikrfneB9VYygj-hGGvF1Z_nRiGfWXAh6a3p80HJT0yuNebUMpAbIzunMK2-2StSaqv6tbSSgXKHMNC-XwM-4BIbg9lJWiRXzLtDddb",
       "rating": 4.9,
       "reviews": 284,
-      "score": 88
+      "score": 92
     },
-    "image": "https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcQopp_LX42SK_mGpVdyAREy50ARmvYnzDqsbp_KSYQ0fnC300chAhB_qhiP7OrvinSarxmu9yy8AogjTw0PnKXU4V4KlZY09OsQ-RCQn4E",
+    "image": "https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcRInyr8FPicAY8L3Yai_JHPcB3LBZXgn_4SnTwa8CpwSBZRfWyeVsR0f3cf8QtNJ8hyynN9uR9oDQjLKD3Lm5MHwg9-CGTycdVS8ccQxNvI",
     "min": 250.0,
     "min_date": "2026-11-29",
     "max": 589.99,
     "max_date": "2026-11-25",
-    "avg": 414.41,
-    "points": 18
+    "avg": 407.07,
+    "points": 19
   }
 }
