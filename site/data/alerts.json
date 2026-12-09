@@ -1,5 +1,20 @@
 [
   {
+    "id": "q-playstation-5-1796775665",
+    "item_id": "q-playstation-5",
+    "name": "Playstation 5",
+    "date": "2026-12-09T00:21:05+00:00",
+    "old": 649.99,
+    "new": 353.0,
+    "pct": 45.7,
+    "currency": "USD",
+    "reasons": [
+      "📉 Bajó 46% desde el último precio",
+      "🏪 En enaireopeninnovation.com"
+    ],
+    "url": "https://www.google.com/search?ibp=oshop&q=Playstation+5&prds=localAnnotatedOfferId:1,catalogid:8839729411153425188,gpcid:1379810546819061673,pvo:2,pvt:hg&gl=us&udm=28&pvorigin=2"
+  },
+  {
     "id": "q-playstation-5-1796592631",
     "item_id": "q-playstation-5",
     "name": "Playstation 5",

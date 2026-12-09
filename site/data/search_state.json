@@ -68,37 +68,37 @@
     "points": 238
   },
   "q-playstation-5": {
-    "checked": "2026-12-08T03:12:02+00:00",
-    "price": 649.99,
+    "checked": "2026-12-09T00:21:04+00:00",
+    "price": 353.0,
     "currency": "USD",
-    "previous": 275.0,
-    "count": 28,
+    "previous": 649.99,
+    "count": 26,
     "stores": 12,
     "cheapest": {
-      "title": "Sony PlayStation 5 Digital Edition 825GB Marvel Wolverine Battle Yellow Bundle",
-      "store": "GameStop",
-      "price": 649.99,
-      "link": "https://www.google.com/search?ibp=oshop&q=Playstation+5&prds=localAnnotatedOfferId:1,catalogid:9908583768713725158,gpcid:1217782193710298178,pvo:2,pvt:hg&gl=us&udm=28&pvorigin=2",
-      "image": "https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcSehW_zw6EbuELVPhhTgzhOuicPFrA6CU__AmaQl0G0c39xBYGGQNMP8MIJuP-ee2u0uCGZkqefpnVupgYrsC1Y-H0e_2RbKGkli8nWWpVDlFAxTzG7KVzYRQ",
+      "title": "Sony PlayStation 5 Console",
+      "store": "enaireopeninnovation.com",
+      "price": 353.0,
+      "link": "https://www.google.com/search?ibp=oshop&q=Playstation+5&prds=localAnnotatedOfferId:1,catalogid:8839729411153425188,gpcid:1379810546819061673,pvo:2,pvt:hg&gl=us&udm=28&pvorigin=2",
+      "image": "https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcSTVuPGtVboib9XjwL9aZ5LwVEhFnbl5cNxuvoPtCJ7LqiYJ6fCpE1ffXDU-AK1rsN4Uq909tkblisTBjq6z_RU4ZVvbAMwUfb2KO8d2Nd89dk1AV9gzpMpBA",
       "rating": 4.7,
-      "reviews": 99
+      "reviews": 155000
     },
     "best_value": {
       "title": "Sony PlayStation 5 Console",
-      "store": "gamestop.com",
-      "price": 659.99,
-      "link": "https://www.google.com/search?ibp=oshop&q=Playstation+5&prds=localAnnotatedOfferId:1,catalogid:17586641211594419830,gpcid:1379810546819061673,pvo:2,pvt:hg&gl=us&udm=28&pvorigin=2",
-      "image": "https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcS_yfzC3YsCNS8OfKzROIz9lwbR8NWPCsgQRY4ABImq3TwE6L1lNuwGn8c5RjAtXUfr8zz8_zQdjWOr2t8SgmIcs_7iPe8k4CjthhYcED18wcIXCtmT33KABQ",
+      "store": "enaireopeninnovation.com",
+      "price": 353.0,
+      "link": "https://www.google.com/search?ibp=oshop&q=Playstation+5&prds=localAnnotatedOfferId:1,catalogid:8839729411153425188,gpcid:1379810546819061673,pvo:2,pvt:hg&gl=us&udm=28&pvorigin=2",
+      "image": "https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcSTVuPGtVboib9XjwL9aZ5LwVEhFnbl5cNxuvoPtCJ7LqiYJ6fCpE1ffXDU-AK1rsN4Uq909tkblisTBjq6z_RU4ZVvbAMwUfb2KO8d2Nd89dk1AV9gzpMpBA",
       "rating": 4.7,
       "reviews": 155000,
       "score": 90
     },
-    "image": "https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcSehW_zw6EbuELVPhhTgzhOuicPFrA6CU__AmaQl0G0c39xBYGGQNMP8MIJuP-ee2u0uCGZkqefpnVupgYrsC1Y-H0e_2RbKGkli8nWWpVDlFAxTzG7KVzYRQ",
+    "image": "https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcSTVuPGtVboib9XjwL9aZ5LwVEhFnbl5cNxuvoPtCJ7LqiYJ6fCpE1ffXDU-AK1rsN4Uq909tkblisTBjq6z_RU4ZVvbAMwUfb2KO8d2Nd89dk1AV9gzpMpBA",
     "min": 250.0,
     "min_date": "2026-11-29",
     "max": 649.99,
     "max_date": "2026-12-08",
-    "avg": 419.22,
-    "points": 20
+    "avg": 416.07,
+    "points": 21
   }
 }
