@@ -68,37 +68,37 @@
     "points": 238
   },
   "q-playstation-5": {
-    "checked": "2026-12-09T00:21:04+00:00",
-    "price": 353.0,
+    "checked": "2026-12-10T04:39:02+00:00",
+    "price": 425.0,
     "currency": "USD",
-    "previous": 649.99,
+    "previous": 353.0,
     "count": 26,
-    "stores": 12,
+    "stores": 14,
     "cheapest": {
-      "title": "Sony PlayStation 5 Console",
+      "title": "Sony PlayStation 5",
       "store": "enaireopeninnovation.com",
-      "price": 353.0,
-      "link": "https://www.google.com/search?ibp=oshop&q=Playstation+5&prds=localAnnotatedOfferId:1,catalogid:8839729411153425188,gpcid:1379810546819061673,pvo:2,pvt:hg&gl=us&udm=28&pvorigin=2",
-      "image": "https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcSTVuPGtVboib9XjwL9aZ5LwVEhFnbl5cNxuvoPtCJ7LqiYJ6fCpE1ffXDU-AK1rsN4Uq909tkblisTBjq6z_RU4ZVvbAMwUfb2KO8d2Nd89dk1AV9gzpMpBA",
+      "price": 425.0,
+      "link": "https://www.google.com/search?ibp=oshop&q=Playstation+5&prds=localAnnotatedOfferId:1,catalogid:10597812698985788426,gpcid:15641639266206031752,pvo:2,pvt:hg&gl=us&udm=28&pvorigin=2",
+      "image": "https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcR7sNYomrGoS4ePkMuuejSFPatuOb8ceyUGAune3H9Lg94-oRrUcmmWT03mKCYqYvCighEOVghAzJ1GJn0r-kPjS3pSSmaYXZza_qxbSHXfH4MDlNKW1KCj",
       "rating": 4.7,
-      "reviews": 155000
+      "reviews": 785
     },
     "best_value": {
-      "title": "Sony PlayStation 5 Console",
+      "title": "Sony PlayStation 5",
       "store": "enaireopeninnovation.com",
-      "price": 353.0,
-      "link": "https://www.google.com/search?ibp=oshop&q=Playstation+5&prds=localAnnotatedOfferId:1,catalogid:8839729411153425188,gpcid:1379810546819061673,pvo:2,pvt:hg&gl=us&udm=28&pvorigin=2",
-      "image": "https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcSTVuPGtVboib9XjwL9aZ5LwVEhFnbl5cNxuvoPtCJ7LqiYJ6fCpE1ffXDU-AK1rsN4Uq909tkblisTBjq6z_RU4ZVvbAMwUfb2KO8d2Nd89dk1AV9gzpMpBA",
+      "price": 425.0,
+      "link": "https://www.google.com/search?ibp=oshop&q=Playstation+5&prds=localAnnotatedOfferId:1,catalogid:10597812698985788426,gpcid:15641639266206031752,pvo:2,pvt:hg&gl=us&udm=28&pvorigin=2",
+      "image": "https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcR7sNYomrGoS4ePkMuuejSFPatuOb8ceyUGAune3H9Lg94-oRrUcmmWT03mKCYqYvCighEOVghAzJ1GJn0r-kPjS3pSSmaYXZza_qxbSHXfH4MDlNKW1KCj",
       "rating": 4.7,
-      "reviews": 155000,
-      "score": 90
+      "reviews": 785,
+      "score": 89
     },
-    "image": "https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcSTVuPGtVboib9XjwL9aZ5LwVEhFnbl5cNxuvoPtCJ7LqiYJ6fCpE1ffXDU-AK1rsN4Uq909tkblisTBjq6z_RU4ZVvbAMwUfb2KO8d2Nd89dk1AV9gzpMpBA",
+    "image": "https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcR7sNYomrGoS4ePkMuuejSFPatuOb8ceyUGAune3H9Lg94-oRrUcmmWT03mKCYqYvCighEOVghAzJ1GJn0r-kPjS3pSSmaYXZza_qxbSHXfH4MDlNKW1KCj",
     "min": 250.0,
     "min_date": "2026-11-29",
     "max": 649.99,
     "max_date": "2026-12-08",
-    "avg": 416.07,
-    "points": 21
+    "avg": 416.47,
+    "points": 22
   }
 }
