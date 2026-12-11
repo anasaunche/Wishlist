@@ -68,37 +68,37 @@
     "points": 238
   },
   "q-playstation-5": {
-    "checked": "2026-12-10T04:39:02+00:00",
-    "price": 425.0,
+    "checked": "2026-12-11T06:49:29+00:00",
+    "price": 279.99,
     "currency": "USD",
-    "previous": 353.0,
-    "count": 26,
-    "stores": 14,
+    "previous": 425.0,
+    "count": 6,
+    "stores": 6,
     "cheapest": {
-      "title": "Sony PlayStation 5",
-      "store": "enaireopeninnovation.com",
-      "price": 425.0,
-      "link": "https://www.google.com/search?ibp=oshop&q=Playstation+5&prds=localAnnotatedOfferId:1,catalogid:10597812698985788426,gpcid:15641639266206031752,pvo:2,pvt:hg&gl=us&udm=28&pvorigin=2",
-      "image": "https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcR7sNYomrGoS4ePkMuuejSFPatuOb8ceyUGAune3H9Lg94-oRrUcmmWT03mKCYqYvCighEOVghAzJ1GJn0r-kPjS3pSSmaYXZza_qxbSHXfH4MDlNKW1KCj",
-      "rating": 4.7,
-      "reviews": 785
+      "title": "Sony PlayStation 4 500 GB Wi-Fi Black",
+      "store": "Walmart - Birdies Games",
+      "price": 279.99,
+      "link": "https://www.google.com/search?ibp=oshop&q=Playstation+5&prds=localAnnotatedOfferId:1,catalogid:14634010996257651200,gpcid:16762973264477179360,pvo:2,pvt:hg&gl=us&udm=28&pvorigin=2",
+      "image": "https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcQnvrWuRsG64gS_FB3PuLjd6__mNY7suKaDFdLd1i1edfo06JreSmoCmQti4S54gN0ElS7DcZtQYu87ZxLztLLr249IYuVZdEJVlvQjnXk",
+      "rating": 4.9,
+      "reviews": 102
     },
     "best_value": {
-      "title": "Sony PlayStation 5",
-      "store": "enaireopeninnovation.com",
-      "price": 425.0,
-      "link": "https://www.google.com/search?ibp=oshop&q=Playstation+5&prds=localAnnotatedOfferId:1,catalogid:10597812698985788426,gpcid:15641639266206031752,pvo:2,pvt:hg&gl=us&udm=28&pvorigin=2",
-      "image": "https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcR7sNYomrGoS4ePkMuuejSFPatuOb8ceyUGAune3H9Lg94-oRrUcmmWT03mKCYqYvCighEOVghAzJ1GJn0r-kPjS3pSSmaYXZza_qxbSHXfH4MDlNKW1KCj",
-      "rating": 4.7,
-      "reviews": 785,
-      "score": 89
+      "title": "Sony PlayStation 4 500 GB Wi-Fi Black",
+      "store": "Walmart - Birdies Games",
+      "price": 279.99,
+      "link": "https://www.google.com/search?ibp=oshop&q=Playstation+5&prds=localAnnotatedOfferId:1,catalogid:14634010996257651200,gpcid:16762973264477179360,pvo:2,pvt:hg&gl=us&udm=28&pvorigin=2",
+      "image": "https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcQnvrWuRsG64gS_FB3PuLjd6__mNY7suKaDFdLd1i1edfo06JreSmoCmQti4S54gN0ElS7DcZtQYu87ZxLztLLr249IYuVZdEJVlvQjnXk",
+      "rating": 4.9,
+      "reviews": 102,
+      "score": 88
     },
-    "image": "https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcR7sNYomrGoS4ePkMuuejSFPatuOb8ceyUGAune3H9Lg94-oRrUcmmWT03mKCYqYvCighEOVghAzJ1GJn0r-kPjS3pSSmaYXZza_qxbSHXfH4MDlNKW1KCj",
+    "image": "https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcQnvrWuRsG64gS_FB3PuLjd6__mNY7suKaDFdLd1i1edfo06JreSmoCmQti4S54gN0ElS7DcZtQYu87ZxLztLLr249IYuVZdEJVlvQjnXk",
     "min": 250.0,
     "min_date": "2026-11-29",
     "max": 649.99,
     "max_date": "2026-12-08",
-    "avg": 416.47,
-    "points": 22
+    "avg": 410.54,
+    "points": 23
   }
 }

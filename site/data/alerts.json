@@ -1,5 +1,20 @@
 [
   {
+    "id": "q-playstation-5-1796971770",
+    "item_id": "q-playstation-5",
+    "name": "Playstation 5",
+    "date": "2026-12-11T06:49:30+00:00",
+    "old": 425.0,
+    "new": 279.99,
+    "pct": 34.1,
+    "currency": "USD",
+    "reasons": [
+      "📉 Bajó 34% desde el último precio",
+      "🏪 En Walmart - Birdies Games"
+    ],
+    "url": "https://www.google.com/search?ibp=oshop&q=Playstation+5&prds=localAnnotatedOfferId:1,catalogid:14634010996257651200,gpcid:16762973264477179360,pvo:2,pvt:hg&gl=us&udm=28&pvorigin=2"
+  },
+  {
     "id": "q-playstation-5-1796775665",
     "item_id": "q-playstation-5",
     "name": "Playstation 5",
