@@ -68,37 +68,37 @@
     "points": 238
   },
   "q-playstation-5": {
-    "checked": "2026-12-11T06:49:29+00:00",
-    "price": 279.99,
+    "checked": "2026-12-12T06:47:31+00:00",
+    "price": 449.99,
     "currency": "USD",
-    "previous": 425.0,
-    "count": 6,
-    "stores": 6,
+    "previous": 279.99,
+    "count": 28,
+    "stores": 17,
     "cheapest": {
-      "title": "Sony PlayStation 4 500 GB Wi-Fi Black",
-      "store": "Walmart - Birdies Games",
-      "price": 279.99,
-      "link": "https://www.google.com/search?ibp=oshop&q=Playstation+5&prds=localAnnotatedOfferId:1,catalogid:14634010996257651200,gpcid:16762973264477179360,pvo:2,pvt:hg&gl=us&udm=28&pvorigin=2",
-      "image": "https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcQnvrWuRsG64gS_FB3PuLjd6__mNY7suKaDFdLd1i1edfo06JreSmoCmQti4S54gN0ElS7DcZtQYu87ZxLztLLr249IYuVZdEJVlvQjnXk",
-      "rating": 4.9,
-      "reviews": 102
+      "title": "Sony PlayStation 5 Digital Edition Console",
+      "store": "Game On! Video Games and More",
+      "price": 449.99,
+      "link": "https://www.google.com/search?ibp=oshop&q=Playstation+5&prds=localAnnotatedOfferId:1,catalogid:4887235756540435899,gpcid:577256501113345286,pvo:2,pvt:hg&gl=us&udm=28&pvorigin=2",
+      "image": "https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcRPOBsgJbjs2Hx4iztjuK39ucXjLggpbNSjBwYruFOdKTt-UtKWKlkEPjeKToKEshL_HmvHw8mE4MW5W70nh1LxvCpNPzP9ux-aj_zHK-E2G2_O0oqLiD4QfQ",
+      "rating": 4.5,
+      "reviews": 6700
     },
     "best_value": {
-      "title": "Sony PlayStation 4 500 GB Wi-Fi Black",
-      "store": "Walmart - Birdies Games",
-      "price": 279.99,
-      "link": "https://www.google.com/search?ibp=oshop&q=Playstation+5&prds=localAnnotatedOfferId:1,catalogid:14634010996257651200,gpcid:16762973264477179360,pvo:2,pvt:hg&gl=us&udm=28&pvorigin=2",
-      "image": "https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcQnvrWuRsG64gS_FB3PuLjd6__mNY7suKaDFdLd1i1edfo06JreSmoCmQti4S54gN0ElS7DcZtQYu87ZxLztLLr249IYuVZdEJVlvQjnXk",
-      "rating": 4.9,
-      "reviews": 102,
-      "score": 88
+      "title": "Sony PlayStation 5 Digital Edition Console",
+      "store": "Game On! Video Games and More",
+      "price": 449.99,
+      "link": "https://www.google.com/search?ibp=oshop&q=Playstation+5&prds=localAnnotatedOfferId:1,catalogid:4887235756540435899,gpcid:577256501113345286,pvo:2,pvt:hg&gl=us&udm=28&pvorigin=2",
+      "image": "https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcRPOBsgJbjs2Hx4iztjuK39ucXjLggpbNSjBwYruFOdKTt-UtKWKlkEPjeKToKEshL_HmvHw8mE4MW5W70nh1LxvCpNPzP9ux-aj_zHK-E2G2_O0oqLiD4QfQ",
+      "rating": 4.5,
+      "reviews": 6700,
+      "score": 83
     },
-    "image": "https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcQnvrWuRsG64gS_FB3PuLjd6__mNY7suKaDFdLd1i1edfo06JreSmoCmQti4S54gN0ElS7DcZtQYu87ZxLztLLr249IYuVZdEJVlvQjnXk",
+    "image": "https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcRPOBsgJbjs2Hx4iztjuK39ucXjLggpbNSjBwYruFOdKTt-UtKWKlkEPjeKToKEshL_HmvHw8mE4MW5W70nh1LxvCpNPzP9ux-aj_zHK-E2G2_O0oqLiD4QfQ",
     "min": 250.0,
     "min_date": "2026-11-29",
     "max": 649.99,
     "max_date": "2026-12-08",
-    "avg": 410.54,
-    "points": 23
+    "avg": 412.18,
+    "points": 24
   }
 }
