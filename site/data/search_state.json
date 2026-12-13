@@ -68,37 +68,37 @@
     "points": 238
   },
   "q-playstation-5": {
-    "checked": "2026-12-12T06:47:31+00:00",
-    "price": 449.99,
+    "checked": "2026-12-13T05:23:43+00:00",
+    "price": 649.99,
     "currency": "USD",
-    "previous": 279.99,
-    "count": 28,
-    "stores": 17,
+    "previous": 449.99,
+    "count": 30,
+    "stores": 13,
     "cheapest": {
-      "title": "Sony PlayStation 5 Digital Edition Console",
-      "store": "Game On! Video Games and More",
-      "price": 449.99,
-      "link": "https://www.google.com/search?ibp=oshop&q=Playstation+5&prds=localAnnotatedOfferId:1,catalogid:4887235756540435899,gpcid:577256501113345286,pvo:2,pvt:hg&gl=us&udm=28&pvorigin=2",
-      "image": "https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcRPOBsgJbjs2Hx4iztjuK39ucXjLggpbNSjBwYruFOdKTt-UtKWKlkEPjeKToKEshL_HmvHw8mE4MW5W70nh1LxvCpNPzP9ux-aj_zHK-E2G2_O0oqLiD4QfQ",
-      "rating": 4.5,
-      "reviews": 6700
+      "title": "Sony PlayStation 5 Digital Edition 825GB Marvel Wolverine Battle Yellow Bundle",
+      "store": "GameStop",
+      "price": 649.99,
+      "link": "https://www.google.com/search?ibp=oshop&q=Playstation+5&prds=localAnnotatedOfferId:1,catalogid:9908583768713725158,gpcid:1217782193710298178,pvo:2,pvt:hg&gl=us&udm=28&pvorigin=2",
+      "image": "https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcSrtJVRg0sTIYaIBDhP9lYdU7_ZWw1XZLKu1kFYRP4UZA8HHoHD70wPjeHbPitWpPWxEeLVIXpMQQA7ByT67G5IJN9LTPjnPYJw7KSFuNeCYPjbwPRZ3xqZsQ",
+      "rating": 4.6,
+      "reviews": 99
     },
     "best_value": {
-      "title": "Sony PlayStation 5 Digital Edition Console",
-      "store": "Game On! Video Games and More",
-      "price": 449.99,
-      "link": "https://www.google.com/search?ibp=oshop&q=Playstation+5&prds=localAnnotatedOfferId:1,catalogid:4887235756540435899,gpcid:577256501113345286,pvo:2,pvt:hg&gl=us&udm=28&pvorigin=2",
-      "image": "https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcRPOBsgJbjs2Hx4iztjuK39ucXjLggpbNSjBwYruFOdKTt-UtKWKlkEPjeKToKEshL_HmvHw8mE4MW5W70nh1LxvCpNPzP9ux-aj_zHK-E2G2_O0oqLiD4QfQ",
-      "rating": 4.5,
-      "reviews": 6700,
-      "score": 83
+      "title": "Sony 1000050116 game console 1 TB Wi-Fi Black",
+      "store": "Prixe Games",
+      "price": 810.0,
+      "link": "https://www.google.com/search?ibp=oshop&q=Playstation+5&prds=localAnnotatedOfferId:1,catalogid:18099376206650092840,gpcid:13569248506995705240,pvo:2,pvt:hg&gl=us&udm=28&pvorigin=2",
+      "image": "https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcTigUERdI01hmy9o2KTVOQiUChbLldjCglUNwlrnASRUqfbpjDYP__h2NWBZv1ua7qGU-3hcGHL5GvxufUBfXh-YXlYxpMqGMf9R40LqPFqC1AdrC9sBvMDJg",
+      "rating": 4.8,
+      "reviews": 615,
+      "score": 84
     },
-    "image": "https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcRPOBsgJbjs2Hx4iztjuK39ucXjLggpbNSjBwYruFOdKTt-UtKWKlkEPjeKToKEshL_HmvHw8mE4MW5W70nh1LxvCpNPzP9ux-aj_zHK-E2G2_O0oqLiD4QfQ",
+    "image": "https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcSrtJVRg0sTIYaIBDhP9lYdU7_ZWw1XZLKu1kFYRP4UZA8HHoHD70wPjeHbPitWpPWxEeLVIXpMQQA7ByT67G5IJN9LTPjnPYJw7KSFuNeCYPjbwPRZ3xqZsQ",
     "min": 250.0,
     "min_date": "2026-11-29",
     "max": 649.99,
     "max_date": "2026-12-08",
-    "avg": 412.18,
-    "points": 24
+    "avg": 421.7,
+    "points": 25
   }
 }
