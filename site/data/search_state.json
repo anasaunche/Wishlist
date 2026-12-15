@@ -68,37 +68,37 @@
     "points": 238
   },
   "q-playstation-5": {
-    "checked": "2026-12-14T04:38:15+00:00",
-    "price": 259.98,
+    "checked": "2026-12-15T10:59:30+00:00",
+    "price": 599.99,
     "currency": "USD",
-    "previous": 649.99,
-    "count": 15,
-    "stores": 12,
+    "previous": 259.98,
+    "count": 28,
+    "stores": 11,
     "cheapest": {
-      "title": "Sony PlayStation 4 1TB Slim Console",
-      "store": "gamestop.com",
-      "price": 259.98,
-      "link": "https://www.google.com/search?ibp=oshop&q=Playstation+5&prds=localAnnotatedOfferId:1,catalogid:16617437904741053003,gpcid:12535274043351195695,pvo:2,pvt:hg&gl=us&udm=28&pvorigin=2",
-      "image": "https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcQ-89CeaTTazSltDi6v2RJl-NRFq_ucdGGrNTMj4zwGBX1BwSeiqZJSjXHCKoUF0NFJ-75ZMFIhNvurOqml4n6pKj2Mw8MSArmOfC7u0XXwmBJYmzEnm23UjQ",
-      "rating": 2.6,
-      "reviews": 1700
+      "title": "Sony PlayStation 5 Slim Console Digital",
+      "store": "Target",
+      "price": 599.99,
+      "link": "https://www.google.com/search?ibp=oshop&q=Playstation+5&prds=localAnnotatedOfferId:1,catalogid:12415824180860130950,gpcid:6261171866791939995,pvo:2,pvt:hg&gl=us&udm=28&pvorigin=2",
+      "image": "https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcQXXgNE5N2VPnl1FlgpDm5Xq99Lrj4fvi8Kh098OvacSYxDlXNiKXncvdt-y-g67k0zSBCyduqq2SXok_n0hJT_NRy3Mj9AOKEFhZ-6nXoo-r6v8xZw8uQb",
+      "rating": null,
+      "reviews": 0
     },
     "best_value": {
-      "title": "Sony PlayStation 4 500GB Black Console",
-      "store": "Walmart - Birdies Games",
-      "price": 279.99,
-      "link": "https://www.google.com/search?ibp=oshop&q=Playstation+5&prds=localAnnotatedOfferId:1,catalogid:1514809483853340697,gpcid:3607752466982843674,pvo:2,pvt:hg&gl=us&udm=28&pvorigin=2",
-      "image": "https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcQhlAB8ipFZgfglr-ioWuL2kRAxBdQRo2EonkrLeGEM82BjA1XOgQdmpumSfuCkN9YKRwTD2Rclh-JhkE_AlVFSKzFo7gOZVhpjuZGIgUqw4SsiqhNuM-bRnw",
-      "rating": 5.0,
-      "reviews": 16000,
-      "score": 100
+      "title": "Sony PlayStation 5 Digital Edition 825GB Marvel Wolverine Battle Yellow Bundle",
+      "store": "GameStop",
+      "price": 649.99,
+      "link": "https://www.google.com/search?ibp=oshop&q=Playstation+5&prds=localAnnotatedOfferId:1,catalogid:9908583768713725158,gpcid:1217782193710298178,pvo:2,pvt:hg&gl=us&udm=28&pvorigin=2",
+      "image": "https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcSehW_zw6EbuELVPhhTgzhOuicPFrA6CU__AmaQl0G0c39xBYGGQNMP8MIJuP-ee2u0uCGZkqefpnVupgYrsC1Y-H0e_2RbKGkli8nWWpVDlFAxTzG7KVzYRQ",
+      "rating": 4.6,
+      "reviews": 99,
+      "score": 78
     },
-    "image": "https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcQ-89CeaTTazSltDi6v2RJl-NRFq_ucdGGrNTMj4zwGBX1BwSeiqZJSjXHCKoUF0NFJ-75ZMFIhNvurOqml4n6pKj2Mw8MSArmOfC7u0XXwmBJYmzEnm23UjQ",
+    "image": "https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcQXXgNE5N2VPnl1FlgpDm5Xq99Lrj4fvi8Kh098OvacSYxDlXNiKXncvdt-y-g67k0zSBCyduqq2SXok_n0hJT_NRy3Mj9AOKEFhZ-6nXoo-r6v8xZw8uQb",
     "min": 250.0,
     "min_date": "2026-11-29",
     "max": 649.99,
     "max_date": "2026-12-08",
-    "avg": 415.48,
-    "points": 26
+    "avg": 422.31,
+    "points": 27
   }
 }
