@@ -68,37 +68,37 @@
     "points": 238
   },
   "q-playstation-5": {
-    "checked": "2026-12-15T10:59:30+00:00",
-    "price": 599.99,
+    "checked": "2026-12-16T06:48:03+00:00",
+    "price": 325.0,
     "currency": "USD",
-    "previous": 259.98,
-    "count": 28,
-    "stores": 11,
+    "previous": 599.99,
+    "count": 27,
+    "stores": 13,
     "cheapest": {
-      "title": "Sony PlayStation 5 Slim Console Digital",
-      "store": "Target",
-      "price": 599.99,
-      "link": "https://www.google.com/search?ibp=oshop&q=Playstation+5&prds=localAnnotatedOfferId:1,catalogid:12415824180860130950,gpcid:6261171866791939995,pvo:2,pvt:hg&gl=us&udm=28&pvorigin=2",
-      "image": "https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcQXXgNE5N2VPnl1FlgpDm5Xq99Lrj4fvi8Kh098OvacSYxDlXNiKXncvdt-y-g67k0zSBCyduqq2SXok_n0hJT_NRy3Mj9AOKEFhZ-6nXoo-r6v8xZw8uQb",
-      "rating": null,
-      "reviews": 0
+      "title": "Sony PlayStation DualSense Wireless Controller",
+      "store": "Timerwood",
+      "price": 325.0,
+      "link": "https://www.google.com/search?ibp=oshop&q=Playstation+5&prds=localAnnotatedOfferId:1,catalogid:17147116360370166377,gpcid:6215260271795925720,pvo:2,pvt:hg&gl=us&udm=28&pvorigin=2",
+      "image": "https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcQhfLlBuR3o5fL5lh1GZGaLOi1Skgxeu5ckSjWFHomLUTBlWRmyRdjSXCHaQyCwjE53yl36prpeIgTenKpY7EA_n6LKbRM1lbv_RSoV9JhQrifJSbIStGb5",
+      "rating": 4.7,
+      "reviews": 159000
     },
     "best_value": {
-      "title": "Sony PlayStation 5 Digital Edition 825GB Marvel Wolverine Battle Yellow Bundle",
-      "store": "GameStop",
-      "price": 649.99,
-      "link": "https://www.google.com/search?ibp=oshop&q=Playstation+5&prds=localAnnotatedOfferId:1,catalogid:9908583768713725158,gpcid:1217782193710298178,pvo:2,pvt:hg&gl=us&udm=28&pvorigin=2",
-      "image": "https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcSehW_zw6EbuELVPhhTgzhOuicPFrA6CU__AmaQl0G0c39xBYGGQNMP8MIJuP-ee2u0uCGZkqefpnVupgYrsC1Y-H0e_2RbKGkli8nWWpVDlFAxTzG7KVzYRQ",
-      "rating": 4.6,
-      "reviews": 99,
-      "score": 78
+      "title": "PlayStation 5 Slim 9599463",
+      "store": "Timerwood",
+      "price": 390.0,
+      "link": "https://www.google.com/search?ibp=oshop&q=Playstation+5&prds=localAnnotatedOfferId:1,catalogid:11555593102151943942,gpcid:4918593111338683511,pvo:2,pvt:hg&gl=us&udm=28&pvorigin=2",
+      "image": "https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcSqcBF7Egb1YHYLIMoWW93nhN2SaWRcahD7JaPXx_IJK2CRRwcaXm2KMjD__HaKAzJHbnP6XVOBb8PtXbVPtBTG6uf12ID_FT1E1FrXedGFtBrH5A24Ke3_",
+      "rating": 4.9,
+      "reviews": 583,
+      "score": 92
     },
-    "image": "https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcQXXgNE5N2VPnl1FlgpDm5Xq99Lrj4fvi8Kh098OvacSYxDlXNiKXncvdt-y-g67k0zSBCyduqq2SXok_n0hJT_NRy3Mj9AOKEFhZ-6nXoo-r6v8xZw8uQb",
+    "image": "https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcQhfLlBuR3o5fL5lh1GZGaLOi1Skgxeu5ckSjWFHomLUTBlWRmyRdjSXCHaQyCwjE53yl36prpeIgTenKpY7EA_n6LKbRM1lbv_RSoV9JhQrifJSbIStGb5",
     "min": 250.0,
     "min_date": "2026-11-29",
     "max": 649.99,
     "max_date": "2026-12-08",
-    "avg": 422.31,
-    "points": 27
+    "avg": 418.83,
+    "points": 28
   }
 }
