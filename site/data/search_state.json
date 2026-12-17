@@ -68,37 +68,37 @@
     "points": 238
   },
   "q-playstation-5": {
-    "checked": "2026-12-16T21:56:09+00:00",
-    "price": 649.99,
+    "checked": "2026-12-17T18:40:15+00:00",
+    "price": 289.99,
     "currency": "USD",
-    "previous": 599.99,
-    "count": 7,
-    "stores": 5,
+    "previous": 649.99,
+    "count": 11,
+    "stores": 10,
     "cheapest": {
-      "title": "Sony PlayStation 5 Digital Edition 825GB Marvel Wolverine Battle Yellow Bundle",
-      "store": "GameStop",
-      "price": 649.99,
-      "link": "https://www.google.com/search?ibp=oshop&q=Playstation+5&prds=localAnnotatedOfferId:1,catalogid:9908583768713725158,gpcid:1217782193710298178,pvo:2,pvt:hg&gl=us&udm=28&pvorigin=2",
-      "image": "https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcSrtJVRg0sTIYaIBDhP9lYdU7_ZWw1XZLKu1kFYRP4UZA8HHoHD70wPjeHbPitWpPWxEeLVIXpMQQA7ByT67G5IJN9LTPjnPYJw7KSFuNeCYPjbwPRZ3xqZsQ",
-      "rating": 3.5,
-      "reviews": 1
+      "title": "Sony PlayStation Vita Wi-Fi",
+      "store": "gamestop.com",
+      "price": 289.99,
+      "link": "https://www.google.com/search?ibp=oshop&q=Playstation+5&prds=localAnnotatedOfferId:1,catalogid:4538399927268374646,gpcid:18026214454312911839,pvo:2,pvt:hg&gl=us&udm=28&pvorigin=2",
+      "image": "https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcQYnSVPexFO2jeESwFfzb8hHcwLaegcbjXYom3DM8rIr6g9MrPGY1htgQ3s-VfFuse9R1DtlJpThFBft6I3FxxzOznFVMuBLc-6nsIVeleiykhhvSvm6lr6vQ",
+      "rating": 4.6,
+      "reviews": 251
     },
     "best_value": {
-      "title": "Sony PlayStation 5 Digital Edition 825GB Marvel Wolverine Battle Yellow Bundle",
-      "store": "GameStop",
-      "price": 649.99,
-      "link": "https://www.google.com/search?ibp=oshop&q=Playstation+5&prds=localAnnotatedOfferId:1,catalogid:9908583768713725158,gpcid:1217782193710298178,pvo:2,pvt:hg&gl=us&udm=28&pvorigin=2",
-      "image": "https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcSrtJVRg0sTIYaIBDhP9lYdU7_ZWw1XZLKu1kFYRP4UZA8HHoHD70wPjeHbPitWpPWxEeLVIXpMQQA7ByT67G5IJN9LTPjnPYJw7KSFuNeCYPjbwPRZ3xqZsQ",
-      "rating": 3.5,
-      "reviews": 1,
-      "score": 60
+      "title": "Sony PlayStation Vita Wi-Fi",
+      "store": "gamestop.com",
+      "price": 289.99,
+      "link": "https://www.google.com/search?ibp=oshop&q=Playstation+5&prds=localAnnotatedOfferId:1,catalogid:4538399927268374646,gpcid:18026214454312911839,pvo:2,pvt:hg&gl=us&udm=28&pvorigin=2",
+      "image": "https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcQYnSVPexFO2jeESwFfzb8hHcwLaegcbjXYom3DM8rIr6g9MrPGY1htgQ3s-VfFuse9R1DtlJpThFBft6I3FxxzOznFVMuBLc-6nsIVeleiykhhvSvm6lr6vQ",
+      "rating": 4.6,
+      "reviews": 251,
+      "score": 84
     },
-    "image": "https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcSrtJVRg0sTIYaIBDhP9lYdU7_ZWw1XZLKu1kFYRP4UZA8HHoHD70wPjeHbPitWpPWxEeLVIXpMQQA7ByT67G5IJN9LTPjnPYJw7KSFuNeCYPjbwPRZ3xqZsQ",
+    "image": "https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcQYnSVPexFO2jeESwFfzb8hHcwLaegcbjXYom3DM8rIr6g9MrPGY1htgQ3s-VfFuse9R1DtlJpThFBft6I3FxxzOznFVMuBLc-6nsIVeleiykhhvSvm6lr6vQ",
     "min": 250.0,
     "min_date": "2026-11-29",
     "max": 649.99,
     "max_date": "2026-12-08",
-    "avg": 430.44,
-    "points": 28
+    "avg": 425.6,
+    "points": 29
   }
 }

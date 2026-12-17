@@ -1,5 +1,20 @@
 [
   {
+    "id": "q-playstation-5-1797532816",
+    "item_id": "q-playstation-5",
+    "name": "Playstation 5",
+    "date": "2026-12-17T18:40:16+00:00",
+    "old": 649.99,
+    "new": 289.99,
+    "pct": 55.4,
+    "currency": "USD",
+    "reasons": [
+      "📉 Bajó 55% desde el último precio",
+      "🏪 En gamestop.com"
+    ],
+    "url": "https://www.google.com/search?ibp=oshop&q=Playstation+5&prds=localAnnotatedOfferId:1,catalogid:4538399927268374646,gpcid:18026214454312911839,pvo:2,pvt:hg&gl=us&udm=28&pvorigin=2"
+  },
+  {
     "id": "q-playstation-5-1797403684",
     "item_id": "q-playstation-5",
     "name": "Playstation 5",
