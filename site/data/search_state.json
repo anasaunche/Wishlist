@@ -68,37 +68,37 @@
     "points": 238
   },
   "q-playstation-5": {
-    "checked": "2026-12-18T18:24:58+00:00",
-    "price": 499.99,
+    "checked": "2026-12-19T17:56:03+00:00",
+    "price": 269.99,
     "currency": "USD",
-    "previous": 289.99,
-    "count": 30,
-    "stores": 16,
+    "previous": 499.99,
+    "count": 6,
+    "stores": 6,
     "cheapest": {
-      "title": "Sony PlayStation 5 Console 1TB",
-      "store": "CTT Home & Culinary",
-      "price": 499.99,
-      "link": "https://www.google.com/search?ibp=oshop&q=Playstation+5&prds=localAnnotatedOfferId:1,catalogid:6864404469306035575,gpcid:3342228554054803697,pvo:2,pvt:hg&gl=us&udm=28&pvorigin=2",
-      "image": "https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcT2Wcmxp2uSZv3n5AQVmAnHgEUyOxRsEt9bdd2WDC2YgXWptVqTiK3zzNVFNRo7U5uz3-gUjd7WY45fDZ0oFSTbjn88lye4XWDyKARoAYU",
-      "rating": 4.1,
-      "reviews": 408
+      "title": "Sony Playstation 4 500 GB Wi-Fi Black",
+      "store": "Walmart - The Game Brain",
+      "price": 269.99,
+      "link": "https://www.google.com/search?ibp=oshop&q=Playstation+5&prds=localAnnotatedOfferId:1,catalogid:1184607821935888446,gpcid:17348612946981770169,pvo:2,pvt:hg&gl=us&udm=28&pvorigin=2",
+      "image": "https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcRtmycbyenVAxSfsBUfMRNbYc664imboT08ncwg8GiX4ux-n2J7xvvqTCFgNpo_H0oaxjXiCgWt8whHb4uEjCvzzxoiH35iGfqcB_FAw13vdYhxiDzNUqpm-g",
+      "rating": 5.0,
+      "reviews": 307
     },
     "best_value": {
-      "title": "Sony PlayStation 5 Console",
-      "store": "GameStop",
-      "price": 669.99,
-      "link": "https://www.google.com/search?ibp=oshop&q=Playstation+5&prds=localAnnotatedOfferId:1,catalogid:445450090790726337,gpcid:4263851725649862256,pvo:2,pvt:hg&gl=us&udm=28&pvorigin=2",
-      "image": "https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcTUbCz2Vu9LcYjFhg2DRsg09-SKgXT46tJpiHlAD6bFEKrhA_L5QM38uE63f9tFK5QKV7qQOFFxvTEQSpXOXP8PJix1uvehDKEeTCmJbXS0thgTRDLWT9kOow",
-      "rating": 4.7,
-      "reviews": 2900,
-      "score": 84
+      "title": "Sony Playstation 4 500 GB Wi-Fi Black",
+      "store": "Walmart - The Game Brain",
+      "price": 269.99,
+      "link": "https://www.google.com/search?ibp=oshop&q=Playstation+5&prds=localAnnotatedOfferId:1,catalogid:1184607821935888446,gpcid:17348612946981770169,pvo:2,pvt:hg&gl=us&udm=28&pvorigin=2",
+      "image": "https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcRtmycbyenVAxSfsBUfMRNbYc664imboT08ncwg8GiX4ux-n2J7xvvqTCFgNpo_H0oaxjXiCgWt8whHb4uEjCvzzxoiH35iGfqcB_FAw13vdYhxiDzNUqpm-g",
+      "rating": 5.0,
+      "reviews": 307,
+      "score": 97
     },
-    "image": "https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcT2Wcmxp2uSZv3n5AQVmAnHgEUyOxRsEt9bdd2WDC2YgXWptVqTiK3zzNVFNRo7U5uz3-gUjd7WY45fDZ0oFSTbjn88lye4XWDyKARoAYU",
+    "image": "https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcRtmycbyenVAxSfsBUfMRNbYc664imboT08ncwg8GiX4ux-n2J7xvvqTCFgNpo_H0oaxjXiCgWt8whHb4uEjCvzzxoiH35iGfqcB_FAw13vdYhxiDzNUqpm-g",
     "min": 250.0,
     "min_date": "2026-11-29",
     "max": 649.99,
     "max_date": "2026-12-08",
-    "avg": 428.08,
-    "points": 30
+    "avg": 422.98,
+    "points": 31
   }
 }

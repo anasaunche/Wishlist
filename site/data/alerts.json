@@ -1,5 +1,20 @@
 [
   {
+    "id": "q-playstation-5-1797702964",
+    "item_id": "q-playstation-5",
+    "name": "Playstation 5",
+    "date": "2026-12-19T17:56:04+00:00",
+    "old": 499.99,
+    "new": 269.99,
+    "pct": 46.0,
+    "currency": "USD",
+    "reasons": [
+      "📉 Bajó 46% desde el último precio",
+      "🏪 En Walmart - The Game Brain"
+    ],
+    "url": "https://www.google.com/search?ibp=oshop&q=Playstation+5&prds=localAnnotatedOfferId:1,catalogid:1184607821935888446,gpcid:17348612946981770169,pvo:2,pvt:hg&gl=us&udm=28&pvorigin=2"
+  },
+  {
     "id": "q-playstation-5-1797532816",
     "item_id": "q-playstation-5",
     "name": "Playstation 5",
