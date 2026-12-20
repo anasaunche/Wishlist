@@ -68,37 +68,37 @@
     "points": 238
   },
   "q-playstation-5": {
-    "checked": "2026-12-19T17:56:03+00:00",
-    "price": 269.99,
+    "checked": "2026-12-20T17:57:06+00:00",
+    "price": 506.55,
     "currency": "USD",
-    "previous": 499.99,
-    "count": 6,
-    "stores": 6,
+    "previous": 269.99,
+    "count": 31,
+    "stores": 16,
     "cheapest": {
-      "title": "Sony Playstation 4 500 GB Wi-Fi Black",
-      "store": "Walmart - The Game Brain",
-      "price": 269.99,
-      "link": "https://www.google.com/search?ibp=oshop&q=Playstation+5&prds=localAnnotatedOfferId:1,catalogid:1184607821935888446,gpcid:17348612946981770169,pvo:2,pvt:hg&gl=us&udm=28&pvorigin=2",
-      "image": "https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcRtmycbyenVAxSfsBUfMRNbYc664imboT08ncwg8GiX4ux-n2J7xvvqTCFgNpo_H0oaxjXiCgWt8whHb4uEjCvzzxoiH35iGfqcB_FAw13vdYhxiDzNUqpm-g",
-      "rating": 5.0,
-      "reviews": 307
+      "title": "Sony PlayStation 5 Digital Edition Call of Duty",
+      "store": "SuperWarehouse.com",
+      "price": 506.55,
+      "link": "https://www.google.com/search?ibp=oshop&q=Playstation+5&prds=localAnnotatedOfferId:1,catalogid:8166421167728088367,gpcid:16977300677843371,pvo:2,pvt:hg&gl=us&udm=28&pvorigin=2",
+      "image": "https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcTksjgcDabnnBMyqu28taQgT8IABn-RXZNlyY0JF66mrQKbzyn_w6XBPN5G1QXm_n446FM1wk65pfdMAq1fA_U0-zrWYRkA4GmdLEN6DcZWqmefb_j-Y-UbgA",
+      "rating": 4.0,
+      "reviews": 90
     },
     "best_value": {
-      "title": "Sony Playstation 4 500 GB Wi-Fi Black",
-      "store": "Walmart - The Game Brain",
-      "price": 269.99,
-      "link": "https://www.google.com/search?ibp=oshop&q=Playstation+5&prds=localAnnotatedOfferId:1,catalogid:1184607821935888446,gpcid:17348612946981770169,pvo:2,pvt:hg&gl=us&udm=28&pvorigin=2",
-      "image": "https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcRtmycbyenVAxSfsBUfMRNbYc664imboT08ncwg8GiX4ux-n2J7xvvqTCFgNpo_H0oaxjXiCgWt8whHb4uEjCvzzxoiH35iGfqcB_FAw13vdYhxiDzNUqpm-g",
-      "rating": 5.0,
-      "reviews": 307,
-      "score": 97
+      "title": "Sony PlayStation 5 PS5 Digital Edition Version Video Game Console",
+      "store": "Mr Price",
+      "price": 844.42,
+      "link": "https://www.google.com/search?ibp=oshop&q=Playstation+5&prds=localAnnotatedOfferId:1,catalogid:1977356917090827473,gpcid:14982709269157770435,pvo:2,pvt:hg&gl=us&udm=28&pvorigin=2",
+      "image": "https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcSAK1vkAWN2xksghvnCaCfym2mO4oscE3u5G9e6kSsdaU7DT2rFQ3nYpbLYsXdGHgbWHowYO_kbmxReaiTjHiXY9JkHE2DbP9ab8Vx72A0jU6ojKCu20K9CLQ",
+      "rating": 4.9,
+      "reviews": 271,
+      "score": 79
     },
-    "image": "https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcRtmycbyenVAxSfsBUfMRNbYc664imboT08ncwg8GiX4ux-n2J7xvvqTCFgNpo_H0oaxjXiCgWt8whHb4uEjCvzzxoiH35iGfqcB_FAw13vdYhxiDzNUqpm-g",
+    "image": "https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcTksjgcDabnnBMyqu28taQgT8IABn-RXZNlyY0JF66mrQKbzyn_w6XBPN5G1QXm_n446FM1wk65pfdMAq1fA_U0-zrWYRkA4GmdLEN6DcZWqmefb_j-Y-UbgA",
     "min": 250.0,
     "min_date": "2026-11-29",
     "max": 649.99,
     "max_date": "2026-12-08",
-    "avg": 422.98,
-    "points": 31
+    "avg": 425.59,
+    "points": 32
   }
 }
