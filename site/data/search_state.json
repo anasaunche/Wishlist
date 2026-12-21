@@ -68,37 +68,37 @@
     "points": 238
   },
   "q-playstation-5": {
-    "checked": "2026-12-20T17:57:06+00:00",
-    "price": 506.55,
+    "checked": "2026-12-21T21:51:41+00:00",
+    "price": 259.99,
     "currency": "USD",
-    "previous": 269.99,
-    "count": 31,
-    "stores": 16,
+    "previous": 506.55,
+    "count": 10,
+    "stores": 8,
     "cheapest": {
-      "title": "Sony PlayStation 5 Digital Edition Call of Duty",
-      "store": "SuperWarehouse.com",
-      "price": 506.55,
-      "link": "https://www.google.com/search?ibp=oshop&q=Playstation+5&prds=localAnnotatedOfferId:1,catalogid:8166421167728088367,gpcid:16977300677843371,pvo:2,pvt:hg&gl=us&udm=28&pvorigin=2",
-      "image": "https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcTksjgcDabnnBMyqu28taQgT8IABn-RXZNlyY0JF66mrQKbzyn_w6XBPN5G1QXm_n446FM1wk65pfdMAq1fA_U0-zrWYRkA4GmdLEN6DcZWqmefb_j-Y-UbgA",
-      "rating": 4.0,
-      "reviews": 90
+      "title": "Persona 5 Take Your Heart Premium Edition",
+      "store": "Walmart - One Stop Pops",
+      "price": 259.99,
+      "link": "https://www.google.com/search?ibp=oshop&q=Playstation+5&prds=localAnnotatedOfferId:1,catalogid:13142498676773502252,gpcid:4872850698360385879,pvo:2,pvt:hg&gl=us&udm=28&pvorigin=2",
+      "image": "https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcRBw4G1OwMkAVN8V8WZCOFMDFXwbSUthjZU728MyNjBYAkavS9vWFsQp9jyESlYEp9vWJz5IAmH88JxQCed63uWH0ODJROFlKVzlEBalON-",
+      "rating": 5.0,
+      "reviews": 53
     },
     "best_value": {
-      "title": "Sony PlayStation 5 PS5 Digital Edition Version Video Game Console",
-      "store": "Mr Price",
-      "price": 844.42,
-      "link": "https://www.google.com/search?ibp=oshop&q=Playstation+5&prds=localAnnotatedOfferId:1,catalogid:1977356917090827473,gpcid:14982709269157770435,pvo:2,pvt:hg&gl=us&udm=28&pvorigin=2",
-      "image": "https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcSAK1vkAWN2xksghvnCaCfym2mO4oscE3u5G9e6kSsdaU7DT2rFQ3nYpbLYsXdGHgbWHowYO_kbmxReaiTjHiXY9JkHE2DbP9ab8Vx72A0jU6ojKCu20K9CLQ",
-      "rating": 4.9,
-      "reviews": 271,
-      "score": 79
+      "title": "PlayStation 4 Pro White 1TB",
+      "store": "Walmart - Itembazaar",
+      "price": 289.89,
+      "link": "https://www.google.com/search?ibp=oshop&q=Playstation+5&prds=localAnnotatedOfferId:1,catalogid:2078421469015301320,gpcid:14013202152743203104,pvo:2,pvt:hg&gl=us&udm=28&pvorigin=2",
+      "image": "https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcS7Tt-MKp5fzmMDNCqEHQKjf2Xk9h8qDbc2jgiP41A_4lhlrt9dlpUTiECWtJDOpC78J_rEg47xHiEnw68PHPSxgp9t-WYMiOG1h8kvfbxJ5uZykXUB9Cya",
+      "rating": 5.0,
+      "reviews": 4400,
+      "score": 98
     },
-    "image": "https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcTksjgcDabnnBMyqu28taQgT8IABn-RXZNlyY0JF66mrQKbzyn_w6XBPN5G1QXm_n446FM1wk65pfdMAq1fA_U0-zrWYRkA4GmdLEN6DcZWqmefb_j-Y-UbgA",
+    "image": "https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcRBw4G1OwMkAVN8V8WZCOFMDFXwbSUthjZU728MyNjBYAkavS9vWFsQp9jyESlYEp9vWJz5IAmH88JxQCed63uWH0ODJROFlKVzlEBalON-",
     "min": 250.0,
     "min_date": "2026-11-29",
     "max": 649.99,
     "max_date": "2026-12-08",
-    "avg": 425.59,
-    "points": 32
+    "avg": 420.57,
+    "points": 33
   }
 }

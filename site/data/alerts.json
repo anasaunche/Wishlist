@@ -1,5 +1,20 @@
 [
   {
+    "id": "q-playstation-5-1797889902",
+    "item_id": "q-playstation-5",
+    "name": "Playstation 5",
+    "date": "2026-12-21T21:51:42+00:00",
+    "old": 506.55,
+    "new": 259.99,
+    "pct": 48.7,
+    "currency": "USD",
+    "reasons": [
+      "📉 Bajó 49% desde el último precio",
+      "🏪 En Walmart - One Stop Pops"
+    ],
+    "url": "https://www.google.com/search?ibp=oshop&q=Playstation+5&prds=localAnnotatedOfferId:1,catalogid:13142498676773502252,gpcid:4872850698360385879,pvo:2,pvt:hg&gl=us&udm=28&pvorigin=2"
+  },
+  {
     "id": "q-playstation-5-1797702964",
     "item_id": "q-playstation-5",
     "name": "Playstation 5",
