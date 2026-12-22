@@ -68,37 +68,37 @@
     "points": 238
   },
   "q-playstation-5": {
-    "checked": "2026-12-21T21:51:41+00:00",
-    "price": 259.99,
+    "checked": "2026-12-22T20:02:00+00:00",
+    "price": 506.55,
     "currency": "USD",
-    "previous": 506.55,
-    "count": 10,
-    "stores": 8,
+    "previous": 259.99,
+    "count": 28,
+    "stores": 17,
     "cheapest": {
-      "title": "Persona 5 Take Your Heart Premium Edition",
-      "store": "Walmart - One Stop Pops",
-      "price": 259.99,
-      "link": "https://www.google.com/search?ibp=oshop&q=Playstation+5&prds=localAnnotatedOfferId:1,catalogid:13142498676773502252,gpcid:4872850698360385879,pvo:2,pvt:hg&gl=us&udm=28&pvorigin=2",
-      "image": "https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcRBw4G1OwMkAVN8V8WZCOFMDFXwbSUthjZU728MyNjBYAkavS9vWFsQp9jyESlYEp9vWJz5IAmH88JxQCed63uWH0ODJROFlKVzlEBalON-",
-      "rating": 5.0,
-      "reviews": 53
+      "title": "Sony PlayStation 5 Digital Edition Call of Duty",
+      "store": "SuperWarehouse.com",
+      "price": 506.55,
+      "link": "https://www.google.com/search?ibp=oshop&q=Playstation+5&prds=localAnnotatedOfferId:1,catalogid:8166421167728088367,gpcid:16977300677843371,pvo:2,pvt:hg&gl=us&udm=28&pvorigin=2",
+      "image": "https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcTyzduszSwGaUYDAJaamUg8FPRPDda-z6Xi6DAu5uO2lROXYSmcDH0C7i6xZzCvfXeeTt6BbkwceoQcHBWnXrH1__6x9bpU6d4dyfrjw1Qv9RYV5hQLCH_l4A",
+      "rating": 3.9,
+      "reviews": 95
     },
     "best_value": {
-      "title": "PlayStation 4 Pro White 1TB",
-      "store": "Walmart - Itembazaar",
-      "price": 289.89,
-      "link": "https://www.google.com/search?ibp=oshop&q=Playstation+5&prds=localAnnotatedOfferId:1,catalogid:2078421469015301320,gpcid:14013202152743203104,pvo:2,pvt:hg&gl=us&udm=28&pvorigin=2",
-      "image": "https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcS7Tt-MKp5fzmMDNCqEHQKjf2Xk9h8qDbc2jgiP41A_4lhlrt9dlpUTiECWtJDOpC78J_rEg47xHiEnw68PHPSxgp9t-WYMiOG1h8kvfbxJ5uZykXUB9Cya",
-      "rating": 5.0,
-      "reviews": 4400,
-      "score": 98
+      "title": "Sony PlayStation 5 Console Slim Digital Edition",
+      "store": "GameStop",
+      "price": 599.99,
+      "link": "https://www.google.com/search?ibp=oshop&q=Playstation+5&prds=localAnnotatedOfferId:1,catalogid:9462261224435293319,gpcid:6261171866791939995,pvo:2,pvt:hg&gl=us&udm=28&pvorigin=2",
+      "image": "https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcSAeGN-H1iv-YC8a5tEa4aY6I103RQFvzEFsIgsInKzOz4tvlZVjPovJDtHrFwDZ9PGDIQ-xY91iq2a4X3o8iRjqm5YhfxoixYn6lQtd_J-m23SUuFYNFgHU1A",
+      "rating": 4.6,
+      "reviews": 26000,
+      "score": 83
     },
-    "image": "https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcRBw4G1OwMkAVN8V8WZCOFMDFXwbSUthjZU728MyNjBYAkavS9vWFsQp9jyESlYEp9vWJz5IAmH88JxQCed63uWH0ODJROFlKVzlEBalON-",
+    "image": "https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcTyzduszSwGaUYDAJaamUg8FPRPDda-z6Xi6DAu5uO2lROXYSmcDH0C7i6xZzCvfXeeTt6BbkwceoQcHBWnXrH1__6x9bpU6d4dyfrjw1Qv9RYV5hQLCH_l4A",
     "min": 250.0,
     "min_date": "2026-11-29",
     "max": 649.99,
     "max_date": "2026-12-08",
-    "avg": 420.57,
-    "points": 33
+    "avg": 423.1,
+    "points": 34
   }
 }
