@@ -1,5 +1,20 @@
 [
   {
+    "id": "q-playstation-5-1798226902",
+    "item_id": "q-playstation-5",
+    "name": "Playstation 5",
+    "date": "2026-12-25T19:28:22+00:00",
+    "old": 599.99,
+    "new": 384.99,
+    "pct": 35.8,
+    "currency": "USD",
+    "reasons": [
+      "📉 Bajó 36% desde el último precio",
+      "🏪 En CTT Home & Culinary"
+    ],
+    "url": "https://www.google.com/search?ibp=oshop&q=Playstation+5&prds=localAnnotatedOfferId:1,catalogid:6864404469306035575,gpcid:4668608993784057262,pvo:2,pvt:hg&gl=us&udm=28&pvorigin=2"
+  },
+  {
     "id": "q-playstation-5-1797889902",
     "item_id": "q-playstation-5",
     "name": "Playstation 5",
