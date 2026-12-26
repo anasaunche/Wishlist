@@ -68,12 +68,12 @@
     "points": 238
   },
   "q-playstation-5": {
-    "checked": "2026-12-25T19:28:21+00:00",
+    "checked": "2026-12-26T18:26:01+00:00",
     "price": 384.99,
     "currency": "USD",
-    "previous": 599.99,
-    "count": 30,
-    "stores": 15,
+    "previous": 384.99,
+    "count": 28,
+    "stores": 12,
     "cheapest": {
       "title": "Sony PlayStation 5 Console 1TB",
       "store": "CTT Home & Culinary",
@@ -98,7 +98,7 @@
     "min_date": "2026-11-29",
     "max": 649.99,
     "max_date": "2026-12-08",
-    "avg": 431.63,
-    "points": 37
+    "avg": 430.4,
+    "points": 38
   }
 }
