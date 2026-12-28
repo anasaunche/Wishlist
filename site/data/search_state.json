@@ -68,37 +68,37 @@
     "points": 238
   },
   "q-playstation-5": {
-    "checked": "2026-12-27T18:36:27+00:00",
-    "price": 859.99,
+    "checked": "2026-12-28T23:31:09+00:00",
+    "price": 599.99,
     "currency": "USD",
-    "previous": 384.99,
-    "count": 20,
-    "stores": 10,
+    "previous": 859.99,
+    "count": 29,
+    "stores": 15,
     "cheapest": {
       "title": "Sony PlayStation 5 Console Slim Digital Edition",
-      "store": "Walmart - antonline.com",
-      "price": 859.99,
+      "store": "GameStop",
+      "price": 599.99,
       "link": "https://www.google.com/search?ibp=oshop&q=Playstation+5&prds=localAnnotatedOfferId:1,catalogid:9462261224435293319,gpcid:6261171866791939995,pvo:2,pvt:hg&gl=us&udm=28&pvorigin=2",
-      "image": "https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcRsrYVMRnf4nQn-PUQhSjvmUjXWFwmohp_9jLgQPHM0RrnyA1OyNh5uFVRDKaKLFWZ331381G5e2qa88jXCke2So7FxWbx70OCOTQyTk70xCMkxixcr7Atggg",
+      "image": "https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcRTfCLOcZkldlw4lVDbJbAeHoD1dxuoc-tiE35G8iw4uZab8VG0sOZdeSL6mCo76HCXEDVtBCUH1358d1NEfoggbxX7TmiME5FVlxTDOXGo_9_D-hoPZvFbp_0",
       "rating": 4.6,
-      "reviews": 38000
+      "reviews": 34000
     },
     "best_value": {
-      "title": "Sony PlayStation 5 Pro Console",
+      "title": "Sony PlayStation 5 Console Slim Digital Edition",
       "store": "GameStop",
-      "price": 899.99,
-      "link": "https://www.google.com/search?ibp=oshop&q=Playstation+5&prds=localAnnotatedOfferId:1,catalogid:4337405995804634306,gpcid:10111951803829893645,pvo:2,pvt:hg&gl=us&udm=28&pvorigin=2",
-      "image": "https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcTnxSmhReBr32PP9YONmFjwf-kzpF_b8VhWoqBvxSNjFfbl5Db8CzMt9---QYfX_Ha_7By3iIx6XDk1it-06zC32Gd-DbkuaK7kADamYucxUDvM175gds0I",
-      "rating": 4.7,
-      "reviews": 12000,
-      "score": 88
+      "price": 599.99,
+      "link": "https://www.google.com/search?ibp=oshop&q=Playstation+5&prds=localAnnotatedOfferId:1,catalogid:9462261224435293319,gpcid:6261171866791939995,pvo:2,pvt:hg&gl=us&udm=28&pvorigin=2",
+      "image": "https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcRTfCLOcZkldlw4lVDbJbAeHoD1dxuoc-tiE35G8iw4uZab8VG0sOZdeSL6mCo76HCXEDVtBCUH1358d1NEfoggbxX7TmiME5FVlxTDOXGo_9_D-hoPZvFbp_0",
+      "rating": 4.6,
+      "reviews": 34000,
+      "score": 86
     },
-    "image": "https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcRsrYVMRnf4nQn-PUQhSjvmUjXWFwmohp_9jLgQPHM0RrnyA1OyNh5uFVRDKaKLFWZ331381G5e2qa88jXCke2So7FxWbx70OCOTQyTk70xCMkxixcr7Atggg",
+    "image": "https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcRTfCLOcZkldlw4lVDbJbAeHoD1dxuoc-tiE35G8iw4uZab8VG0sOZdeSL6mCo76HCXEDVtBCUH1358d1NEfoggbxX7TmiME5FVlxTDOXGo_9_D-hoPZvFbp_0",
     "min": 250.0,
     "min_date": "2026-11-29",
     "max": 859.99,
     "max_date": "2026-12-27",
-    "avg": 441.42,
-    "points": 39
+    "avg": 445.38,
+    "points": 40
   }
 }
