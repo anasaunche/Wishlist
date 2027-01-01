@@ -68,37 +68,37 @@
     "points": 238
   },
   "q-playstation-5": {
-    "checked": "2026-12-31T20:42:06+00:00",
-    "price": 659.99,
+    "checked": "2027-01-01T21:01:39+00:00",
+    "price": 399.99,
     "currency": "USD",
-    "previous": 384.99,
-    "count": 21,
+    "previous": 659.99,
+    "count": 31,
     "stores": 10,
     "cheapest": {
-      "title": "Sony PlayStation 5 Console Slim Digital Edition",
+      "title": "Sony PlayStation 5 Console Digital Edition",
       "store": "GameStop",
-      "price": 659.99,
-      "link": "https://www.google.com/search?ibp=oshop&q=Playstation+5&prds=localAnnotatedOfferId:1,catalogid:1580281217579810964,gpcid:6261171866791939995,pvo:2,pvt:hg&gl=us&udm=28&pvorigin=2",
-      "image": "https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcQGp9vnB0FpntEQ9VpLzioXoYinpM5kWBW6g6ORUxVcc1emoyXDz7YMUQH3JrnjwFbHh-dDlU66fZ8nGRIIMu6yNWASSSCjJNAPp_F5eJukQiPSLXGoGDI6oA",
-      "rating": 4.6,
-      "reviews": 30000
+      "price": 399.99,
+      "link": "https://www.google.com/search?ibp=oshop&q=Playstation+5&prds=localAnnotatedOfferId:1,catalogid:8039622388823297908,gpcid:4087287651436414768,pvo:2,pvt:hg&gl=us&udm=28&pvorigin=2",
+      "image": "https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcRROWEDAPf9OQltDwiyaFMtPzqjX0Y5qtf1M_TPBCICSLvAy5WoletUc8oGEYDFRC7mBgDG5hs3NRc1oMJ3WtEEBkQbwY13NxXExRlOwgBEFrzuj_oozmPB",
+      "rating": 4.5,
+      "reviews": 4300
     },
     "best_value": {
-      "title": "Sony PlayStation 5 Console Slim Digital Edition",
+      "title": "Sony PlayStation 5 Console Digital Edition",
       "store": "GameStop",
-      "price": 659.99,
-      "link": "https://www.google.com/search?ibp=oshop&q=Playstation+5&prds=localAnnotatedOfferId:1,catalogid:1580281217579810964,gpcid:6261171866791939995,pvo:2,pvt:hg&gl=us&udm=28&pvorigin=2",
-      "image": "https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcQGp9vnB0FpntEQ9VpLzioXoYinpM5kWBW6g6ORUxVcc1emoyXDz7YMUQH3JrnjwFbHh-dDlU66fZ8nGRIIMu6yNWASSSCjJNAPp_F5eJukQiPSLXGoGDI6oA",
-      "rating": 4.6,
-      "reviews": 30000,
-      "score": 86
+      "price": 399.99,
+      "link": "https://www.google.com/search?ibp=oshop&q=Playstation+5&prds=localAnnotatedOfferId:1,catalogid:8039622388823297908,gpcid:4087287651436414768,pvo:2,pvt:hg&gl=us&udm=28&pvorigin=2",
+      "image": "https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcRROWEDAPf9OQltDwiyaFMtPzqjX0Y5qtf1M_TPBCICSLvAy5WoletUc8oGEYDFRC7mBgDG5hs3NRc1oMJ3WtEEBkQbwY13NxXExRlOwgBEFrzuj_oozmPB",
+      "rating": 4.5,
+      "reviews": 4300,
+      "score": 83
     },
-    "image": "https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcQGp9vnB0FpntEQ9VpLzioXoYinpM5kWBW6g6ORUxVcc1emoyXDz7YMUQH3JrnjwFbHh-dDlU66fZ8nGRIIMu6yNWASSSCjJNAPp_F5eJukQiPSLXGoGDI6oA",
+    "image": "https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcRROWEDAPf9OQltDwiyaFMtPzqjX0Y5qtf1M_TPBCICSLvAy5WoletUc8oGEYDFRC7mBgDG5hs3NRc1oMJ3WtEEBkQbwY13NxXExRlOwgBEFrzuj_oozmPB",
     "min": 250.0,
     "min_date": "2026-11-29",
     "max": 859.99,
     "max_date": "2026-12-27",
-    "avg": 447.91,
-    "points": 43
+    "avg": 446.82,
+    "points": 44
   }
 }
